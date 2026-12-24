@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La tribu te recibe en casa | Tribu Génesis</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:wght@500;600&family=Italiana&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#dfba72;--gold2:#f6dda3;--cream:#f7edcf;--line:rgba(235,198,126,.4)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;overflow-x:hidden;color:var(--cream);background:#06140f;font:500 1.15rem/1.55 "Cormorant Garamond",Georgia,serif}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(rgba(3,17,12,.3),rgba(3,17,12,.55)),url("fondo-noche-jungla.jpeg") center top/cover}
+main{width:min(720px,100% - 24px);margin:auto;padding:24px 0 60px;text-align:center}
+.logo{width:min(320px,70vw);filter:drop-shadow(0 0 22px rgba(223,186,114,.35))}
+h1,.heading{color:var(--gold2);font-family:"Italiana",serif;font-weight:500;text-shadow:0 3px 18px #000}
+h1{margin:8px 0;font-size:clamp(2.4rem,9vw,4.2rem);line-height:1.05}
+.heading{margin:0 0 20px;font-size:clamp(1.9rem,6vw,2.5rem)}
+.script{font:1.7rem/1.3 "Great Vibes",cursive;color:var(--gold2)}
+section{margin-top:52px}
+.panel{position:relative;padding:34px 22px;border:1px solid var(--line);border-radius:14px;background:rgba(7,30,21,.82);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.panel::before,.panel::after{content:"";position:absolute;width:34px;height:34px;pointer-events:none}
+.panel::before{top:9px;left:9px;border-top:2px solid var(--gold);border-left:2px solid var(--gold)}
+.panel::after{bottom:9px;right:9px;border-bottom:2px solid var(--gold);border-right:2px solid var(--gold)}
+.activities{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.activities p{margin:10px 0 0;line-height:1.15}
+.icon{display:grid;place-items:center;margin:auto;width:clamp(66px,17vw,100px);aspect-ratio:1;border:1.5px solid var(--gold);border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(246,221,163,.3),rgba(9,34,23,.8));box-shadow:0 0 18px rgba(223,186,114,.3),inset 0 0 14px rgba(246,221,163,.18)}
+.icon svg{width:58%;height:58%}
+.ico{fill:none;stroke:#f0d393;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.lleno{fill:#f0d393}
+.row{display:flex;align-items:center;gap:14px;max-width:430px;margin:0 auto 14px;text-align:left}
+.row svg{flex:none;width:30px;height:30px}.row b{color:var(--gold)}
+.btn,button{display:inline-block;padding:13px 28px;border:0;border-radius:999px;color:#0a1a12;background:linear-gradient(110deg,#f6dda3,#c99a50);font:700 .9rem "Cinzel",serif;text-decoration:none;cursor:pointer}
+.days{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0;padding:0;border:0}
+.days legend{width:100%;margin-bottom:10px}
+.day{cursor:pointer;position:relative}.day input{position:absolute;opacity:0}
+.day span{display:grid;justify-items:center;padding:16px;border:1px solid var(--line);border-radius:10px;background:rgba(5,24,16,.75);font:600 1.05rem "Cinzel",serif}
+.day svg{width:48px;height:48px}.day em{font:500 1.05rem "Cormorant Garamond",serif}
+.day input:checked+span{border:2px solid var(--gold2);background:rgba(58,90,50,.85);box-shadow:0 0 22px rgba(246,221,163,.45)}
+.day input:focus-visible+span{outline:3px solid #7fe0a0}
+.field{width:100%;height:50px;margin-top:12px;padding:0 14px;border:1px solid var(--line);border-radius:8px;color:var(--cream);background:rgba(3,18,12,.8);font:inherit}
+button{width:100%;margin-top:18px}button:disabled{opacity:.6}
+#no{display:inline-block;margin-top:14px;color:var(--gold2)}
+#estado{min-height:24px;color:var(--gold2)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+<symbol id="piscina" viewBox="0 0 24 24"><path d="M7 16V6a2.5 2.5 0 0 1 5 0M14 16V6a2.5 2.5 0 0 1 5 0M7 9h7M7 13h7M2 19q2.5-2 5 0t5 0 5 0 5 0M2 22q2.5-2 5 0t5 0 5 0 5 0"/></symbol>
+<symbol id="cartas" viewBox="0 0 24 24"><rect x="2" y="6" width="9" height="12" rx="1.5" transform="rotate(-18 6 12)"/><rect x="12" y="2" width="9" height="11" rx="1.5" transform="rotate(14 16 8)"/><rect x="9" y="11" width="10" height="11" rx="1.5" transform="rotate(6 14 16)"/><path d="M6 10h.1M7 14h.1M15 6h.1M18 9h.1M12 14h.1M14 16.5h.1M16 19h.1"/></symbol>
+<symbol id="grupo" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><circle cx="4.5" cy="10" r="2.5"/><circle cx="19.5" cy="10" r="2.5"/><path d="M6 20v-3q1-4.5 6-4.5t6 4.5v3zM0 19v-2q.5-3.5 4.5-3.5 1.5 0 2.5.7Q5 16 5 19zM24 19v-2q-.5-3.5-4.5-3.5-1.5 0-2.5.7 2 1.8 2 4.8z"/></symbol>
+<symbol id="arbol" viewBox="0 0 24 24"><path d="M8 22v-7M8 18l-3-3M8 16l3-3M5 15a4 4 0 0 1-2-6 4 4 0 0 1 3-5 3.5 3.5 0 0 1 6 1 4 4 0 0 1 1 7q-2 4-8 3M13 21c0-6 3-8 9-8 0 6-3 9-9 8zM13 21l5-5"/></symbol>
+<symbol id="fecha" viewBox="0 0 24 24"><path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4M8 14h.1M12 14h.1M16 14h.1M8 17h.1M12 17h.1"/></symbol>
+<symbol id="reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 22s-7-7-7-12a7 7 0 0 1 14 0c0 5-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4 4l2 2M18 18l2 2M4 20l2-2M18 6l2-2"/></symbol>
+<symbol id="luna" viewBox="0 0 24 24"><path d="M11 3a9.5 9.5 0 1 0 10 13A8 8 0 0 1 11 3z"/></symbol>
+</svg>
+<main>
+<header>
+  <img class="logo" src="logo-genesis.png" alt="Logo de Tribu Génesis">
+  <h1>La tribu te recibe en casa</h1>
+  <p class="script">Un encuentro para agradecer, compartir y conectar</p>
+</header>
+
+<section class="panel">
+  <p>Querida comunidad PLS:</p>
+  <p>antes de que Génesis diera su primer paso, ustedes ya habían recorrido el camino.</p>
+  <p>Gracias por recibirnos con los brazos abiertos, por su ejemplo y por hacernos sentir parte de esta gran familia.</p>
+  <p>Hoy queremos devolverles un poco de ese cariño con un día para descansar, reír y celebrar juntos.</p>
+  <p class="script">Bienvenidos, este encuentro es para ustedes.</p>
+</section>
+
+<section>
+  <h2 class="heading">¿Qué nos espera?</h2>
+  <div class="activities">
+    <div><span class="icon"><svg class="ico"><use href="#piscina"/></svg></span><p>Piscina</p></div>
+    <div><span class="icon"><svg class="ico"><use href="#cartas"/></svg></span><p>Dinámicas</p></div>
+    <div><span class="icon"><svg class="lleno"><use href="#grupo"/></svg></span><p>Compartir en comunidad</p></div>
+    <div><span class="icon"><svg class="ico"><use href="#arbol"/></svg></span><p>Naturaleza y buena energía</p></div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="row"><svg class="ico"><use href="#fecha"/></svg><span><b>Fecha:</b> Sábado 26 o domingo 27 de diciembre</span></div>
+  <div class="row"><svg class="ico"><use href="#reloj"/></svg><span><b>Hora:</b> Sábado 4:00 p.m. • Domingo 9:00 a.m.</span></div>
+  <div class="row"><svg class="ico"><use href="#pin"/></svg><span><b>Lugar:</b> Finca</span></div>
+  <a class="btn" href="https://www.google.com/maps?q=3.7637117,-76.2332611" target="_blank" rel="noopener">Ver ubicación</a>
+</section>
+
+<section class="panel">
+  <h2 class="heading">Confirma tu asistencia</h2>
+  <form id="f">
+    <fieldset class="days">
+      <legend>¿Qué día nos acompañas?</legend>
+      <label class="day"><input type="radio" name="dia" value="Sábado" required><span><svg class="ico"><use href="#sol"/></svg>Sábado<em>4:00 p.m.</em></span></label>
+      <label class="day"><input type="radio" name="dia" value="Domingo"><span><svg class="lleno"><use href="#luna"/></svg>Domingo<em>9:00 a.m.</em></span></label>
+    </fieldset>
+    <input class="field" name="nombre" required maxlength="80" autocomplete="name" placeholder="Nombre completo" aria-label="Nombre completo">
+    <input class="field" name="celular" required type="tel" pattern="[0-9 +]{7,15}" autocomplete="tel" placeholder="Celular" aria-label="Celular">
+    <input class="field" name="personas" required type="number" min="1" max="10" placeholder="Número de personas, contándote (1 a 10)" aria-label="Número de personas, contándote">
+    <button>Confirmar asistencia</button>
+    <a id="no" href="#">Esta vez no puedo ir</a>
+    <p id="estado" role="status"></p>
+  </form>
+</section>
+
+<p class="script">Con gratitud,<br>Tribu Génesis</p>
+</main>
+<script>
+const URL_HOJA = "https://script.google.com/macros/s/AKfycbzA_9MRasG6F8E0owkpUnlZk6G44cNR1VPKc4WP2d7pI1HiF8Q0XYbDkuCN-ZiT01M_zQ/exec"; // Pegar aquí la URL de Apps Script (termina en /exec)
+
+const f = document.getElementById("f");
+const estado = document.getElementById("estado");
+const boton = f.querySelector("button");
+let enviando = false;
+
+async function enviar(noVa) {
+  if (enviando) return;
+  if (!URL_HOJA) {
+    estado.textContent = "Las confirmaciones aún no están activas.";
+    return;
+  }
+  const datos = new URLSearchParams(new FormData(f));
+  if (noVa) { datos.set("dia", "No puede"); datos.set("personas", "0"); }
+  enviando = boton.disabled = true;
+  estado.textContent = "Enviando…";
+  try {
+    const respuesta = await (await fetch(URL_HOJA, { method: "POST", body: datos })).json();
+    if (!respuesta.ok) throw new Error();
+    estado.textContent = noVa ? "Gracias por avisarnos." : "¡Listo! Te esperamos el " + datos.get("dia").toLowerCase() + ".";
+  } catch (e) {
+    estado.textContent = "No se pudo enviar. Inténtalo de nuevo.";
+  }
+  enviando = boton.disabled = false;
+}
+
+f.addEventListener("submit", e => { e.preventDefault(); enviar(false); });
+document.getElementById("no").addEventListener("click", e => {
+  e.preventDefault();
+  if (f.elements.nombre.reportValidity() && f.elements.celular.reportValidity()) enviar(true);
+});
+</script>
+</body>
+</html>
